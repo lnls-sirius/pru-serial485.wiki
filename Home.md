@@ -7,7 +7,7 @@ This interface has been implemented to be a connection point between Sirius Cont
 
 Focused on interacting with Sirius Power Supply Controllers (called UDCs), a high baudrate is required, once their control and monitoring are essential for accelerators to work properly. The higher it is, the more information about them is available to PS team and operators.
 
-Using Beaglebone's PRUs allow us to have real-time operations inside a Linux userspace, thus increasing system performance and maintenance, as well as decreasing further code development time.
+Using Beaglebone's PRUs allow us to have real-time operations inside a Linux userspace, thus increasing system performance and maintenance, as well as decreasing further code development complexity.
 
 
 
