@@ -3,5 +3,6 @@ _PRU-based high performance serial communication_
 
 
 
-_Author:_  
-Patricia H. Nallin (_patricia.nallin@lnls.br_)
+_Contact the author:_  
+Patricia H. Nallin (_patricia.nallin@lnls.br_)<br>
+_Brazilian Synchrotron Light Lab_
