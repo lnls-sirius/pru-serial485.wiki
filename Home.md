@@ -13,7 +13,7 @@ Using Beaglebone's PRUs allow us to have real-time operations inside a Linux use
 
 ### Hardware Design
 Once it is a software project based on Beaglebone Black, a baseboard is needed in order to place external hardware components and physically connect equipment to be monitored. For this purpose, SERIALxxCON, a multi-serial hardware interface, was designed to provide level converters and many other features.
-For further information, see project details.
+For further information, see [project details](https://wiki-sirius.lnls.br/mediawiki/index.php/CON:SERIALxxCON).
 
 
 ### Software Developments
